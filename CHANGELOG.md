@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- Fixed for Stonewards 0.3.1: enemy count scaling works with the new wave system (the old patch target was removed in 0.3.1).
+
 ## 0.2.0
 
 - Scaling for lobbies over 4 players: more enemies per wave, more mining, barrel and enemy drop yield, and optional combat and forge cost multipliers. All host-side and configurable.
