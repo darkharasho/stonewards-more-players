@@ -1,0 +1,19 @@
+{
+  "$schema": "https://hml-share.project96.workers.dev/v1/catalog/schema.json",
+  "schema": 1,
+  "mods": [
+    {
+      "id": "more-players",
+      "name": "MorePlayers",
+      "description": "Raises the multiplayer lobby cap above 4 players. Only the host needs it.",
+      "games": [
+        "stonewards"
+      ],
+      "icon": "thunderstore/icon.png",
+      "readme": "thunderstore/README.md",
+      "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+      ]
+    }
+  ]
+}
