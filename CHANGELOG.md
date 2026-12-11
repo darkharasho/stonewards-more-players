@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2
+
+- Fixed for Stonewards 0.4.4: the mod loads again (the game replaced its Steam lobby class, which the mod hooked to apply the player cap).
+
 ## 0.2.1
 
 - Fixed for Stonewards 0.3.1: enemy count scaling works with the new wave system (the old patch target was removed in 0.3.1).

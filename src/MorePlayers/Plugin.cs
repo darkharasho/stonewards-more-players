@@ -10,7 +10,7 @@ namespace MorePlayers
     {
         public const string PluginGuid = "com.darkharasho.stonewards.moreplayers";
         public const string PluginName = "MorePlayers";
-        public const string PluginVersion = "0.2.1";
+        public const string PluginVersion = "0.2.2";
 
         internal static ManualLogSource Log;
         internal static ConfigEntry<int> MaxPlayers;

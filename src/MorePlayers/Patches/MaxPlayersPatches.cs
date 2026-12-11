@@ -3,7 +3,7 @@ using Mirror;
 
 namespace MorePlayers.Patches
 {
-    // maxConnections sizes the Steam lobby (SteamLobby.HostLobby), caps Mirror's server and sets how
+    // maxConnections sizes the Steam lobby (LobbyService.HostLobby), caps Mirror's server and sets how
     // many rows the session settings screen builds, so raising it is all hosting needs.
     [HarmonyPatch(typeof(StoneWardsNetworkManager), nameof(StoneWardsNetworkManager.Awake))]
     internal static class RaiseMaxConnectionsPatch
@@ -18,7 +18,7 @@ namespace MorePlayers.Patches
     }
 
     // Pick up config changes made in-game before the next lobby is created.
-    [HarmonyPatch(typeof(SteamLobby), nameof(SteamLobby.HostLobby))]
+    [HarmonyPatch(typeof(LobbyService), nameof(LobbyService.HostLobby))]
     internal static class RefreshBeforeHostPatch
     {
         private static void Prefix() => RaiseMaxConnectionsPatch.Apply(NetworkManager.singleton);
